@@ -113,4 +113,4 @@ You can select which server to use in your MCP client configuration or tooling.
 
 ## 📄 License
 
-MIT License. See [LICENSE](LICENSE) for details.
+MITNC-1.0 source-available license. See [LICENSE](LICENSE) for details.
